@@ -2,7 +2,13 @@
 
 [Learning home](README.md) · [Glossary](GLOSSARY.md) · [Project milestones](../docs/ROADMAP.md)
 
-**Available now:** [01 — From source code to a visitor’s browser](01-foundations/01-project-overview.md). Everything after this lesson is a study plan, not a collection of missing files. Follow it as work creates a need.
+**Available through M0.2:** Six lessons in the [lesson library](README.md). Try one study session at a time:
+
+1. **Trace execution.** Review the [first import](01-foundations/01-project-overview.md), then predict the [runtime probes](01-foundations/02-javascript-runtimes.md) before running them.
+2. **Trace a command.** Inspect a [Node process](02-development-tools/01-nodejs.md), distinguish [npm from npx](02-development-tools/02-npm-and-npx.md) and identify the [PowerShell launcher](02-development-tools/03-environment-and-path.md).
+3. **Make a compatibility decision.** Use the [version-range exercise](02-development-tools/04-semantic-versioning.md) to justify keeping or replacing a tool. Explain why a passing version check does not prove a build will work.
+
+The first build and later rows below are future practice, not installation instructions.
 
 | When | Learn | Practice and explain |
 | --- | --- | --- |

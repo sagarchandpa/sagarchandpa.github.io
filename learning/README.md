@@ -4,6 +4,19 @@
 
 **Start here:** [Lesson 01 — From source code to a visitor’s browser](01-foundations/01-project-overview.md). No installation required.
 
+## Lesson library
+
+| Lesson | Question to answer | Time |
+| --- | --- | --- |
+| [01 · Project overview](01-foundations/01-project-overview.md) | What happens between a commit and a browser visit? | 25–40 min |
+| [02 · JavaScript runtimes](01-foundations/02-javascript-runtimes.md) | Why does `typeof document` work in Node.js? | 15 min |
+| [03 · Node.js](02-development-tools/01-nodejs.md) | What exactly starts when I run `node`? | 15 min |
+| [04 · npm and npx](02-development-tools/02-npm-and-npx.md) | How can two projects use different Vite versions? | 15 min |
+| [05 · PowerShell and PATH](02-development-tools/03-environment-and-path.md) | Why do two commands report different launchers? | 10 min |
+| [06 · Version ranges](02-development-tools/04-semantic-versioning.md) | Does this Node.js version satisfy both tools? | 15 min |
+
+**Returning after M0.1?** Start with Lesson 02. Run examples in PowerShell, not the browser console. No project setup is needed. The registry queries in Lesson 06 require internet access; the recorded results also work offline.
+
 ## Pick a session
 
 - **10 minutes:** Trace the diagram in Lesson 01. Close it and name one job each for React, TypeScript and Vite.

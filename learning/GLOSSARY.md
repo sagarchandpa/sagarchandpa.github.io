@@ -44,3 +44,26 @@
 | Artifact | A generated output, such as the production JavaScript bundle. |
 | Deployment | Publishing the intended output to a hosting environment. |
 | Static hosting | Serving existing files rather than running custom server code per request. The browser can still run interactive JavaScript. |
+
+## Inspecting the environment
+
+| Term | Meaning in this project |
+| --- | --- |
+| ECMAScript | The standardized language, distinct from browser or Node APIs. |
+| Engine / V8 | Software that executes JavaScript. V8 is used in Chrome and Node.js. |
+| Blink | Chromium’s rendering engine, including its DOM implementation. |
+| Host binding | The connection that exposes a host capability to JavaScript. |
+| TDZ | Temporal dead zone: a lexical binding exists but cannot yet be read. |
+| jsdom | A library implementing parts of the web platform in Node.js, not a full layout engine. |
+| Process | A running instance of a program, with a working directory and environment. |
+| libuv | A library Node uses for event-loop and asynchronous I/O infrastructure. |
+| CLI | Command-line interface: how a program accepts commands and options as text. |
+| PATH | An ordered list of directories searched for external commands. |
+| PATHEXT | Windows extensions used in executable discovery when an extension is omitted. |
+| Shim | A small launcher that forwards a command and its arguments to the real tool. |
+| Registry | A service providing package metadata and package downloads. |
+| npx | A command for executing package binaries using npm’s execution machinery. |
+| SemVer | A versioning convention using major, minor and patch numbers to communicate change. |
+| LTS | Long-term support: a maintained release line, not a guarantee every patch is current. |
+| engines | Package metadata describing supported runtime versions. |
+| Dist-tag | A movable registry label such as `latest` that selects a package version. |
