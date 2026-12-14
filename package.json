@@ -1,0 +1,10 @@
+{
+  "name": "sagarchandpa.github.io",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Personal portfolio for Sagar Chandpa — Frontend Developer.",
+  "author": "Sagar Chandpa",
+  "license": "MIT",
+  "scripts": {}
+}
