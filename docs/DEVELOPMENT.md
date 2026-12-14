@@ -12,17 +12,29 @@
 
 ## Watcher handoff
 
-Project Watcher 3.3.0 handles local imports for project `portfolio`. Its generated project instructions are authoritative. To retrieve them without overwriting the clipboard:
+Project Watcher 3.5.0 handles local imports for project `portfolio`. Its generated project instructions are authoritative. To retrieve them without overwriting the clipboard:
 
 ```powershell
 watcher instructions -p portfolio --no-copy
 ```
 
-With Watcher running, download the single update ZIP into the watched folder. Let Watcher process it; do not manually extract over the repository. Check the report for the project, branch, commit and changed files. If an import fails, share the exact feedback before retrying. Do not blindly apply a second copy.
+This project uses **review mode** (`watcher mode review -p portfolio`). Each agent-delivery ZIP is applied to the current branch but **not committed** automatically. Review the changes in Git (or with Watcher), then commit with `watcher approve -p portfolio` (or Git) when the change is understood and correct.
+
+With Watcher running, download the single update ZIP into the watched folder. Let Watcher process it; do not manually extract over the repository. Check the report for the project, branch and changed files. If an import fails, share the exact feedback before retrying. Do not blindly apply a second copy.
+
+Useful commands:
+
+```powershell
+watcher where -p portfolio
+watcher show -p portfolio --diff
+watcher approve -p portfolio
+```
 
 ## Reviewing M0.1 locally
 
-From the portfolio repository after the import, compare the branch and commit with the import report:
+From the portfolio repository after the import, review what changed. In **review mode** (current), Watcher applies the files to the working tree but does not commit them yet, so inspect the diff first (`git diff` or `watcher show -p portfolio --diff`) and commit when ready (`watcher approve -p portfolio`, or Git). In commit mode, Watcher creates the commit automatically.
+
+After the change is committed, compare the branch and commit with the import report:
 
 ```powershell
 git status
