@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Brief](PROJECT_BRIEF.md) · [Study topics](../learning/ROADMAP.md)
 
-**M0.1 completed:** Watcher finished the documentation import and the commit reached `main`. **M0.2 assessment completed:** the local checks below inform the [tooling lessons](../learning/README.md). **M1.1 completed:** npm project manifest and repository ignore rules initialized. **M1.2 in progress:** introduce Vite dev server and a minimal ES module entry (no React/TypeScript yet).
+**M0.1 completed:** Watcher finished the documentation import and the commit reached `main`. **M0.2 assessment completed:** the local checks below inform the [tooling lessons](../learning/README.md). **M1.1 completed:** npm project manifest and repository ignore rules initialized. **M1.2 completed:** Vite dev server and a minimal ES module entry added. **M1.3 in progress:** introduce TypeScript configuration and type checking (no React yet).
 
 - Windows PowerShell 5.1 (64-bit), VS Code 1.150.0, Node.js 24.16.0, npm and npx 11.13.0 responded successfully. Git listed the ten M0.1 documents and a clean working tree.
 - On 2026-12-13, registry queries reported Vite 8.4.2 and create-vite 9.4.0. Both declared Node `^20.19.0 || >=22.12.0`. Node 24.16.0 satisfies the latter range. The npm major-update notice does not change that result.

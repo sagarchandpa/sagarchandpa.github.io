@@ -16,8 +16,9 @@
 | [06 · Version ranges](02-development-tools/04-semantic-versioning.md) | Does this Node.js version satisfy both tools? | 15 min |
 | [07 · The package manifest](02-development-tools/05-package-json.md) | What does `package.json` do for a project? | 15 min |
 | [08 · Vite and ES modules](02-development-tools/06-vite-and-es-modules.md) | What does Vite do, and how does a browser load a module? | 20–30 min |
+| [09 · TypeScript basics](02-development-tools/07-typescript-basics.md) | What does TypeScript catch that JavaScript does not? | 20–30 min |
 
-**Returning after M1.1?** Start with Lesson 02 for the runtime and tooling lessons. Lessons 07–08 cover the first project setup; run their commands from the repository root after the matching files are in place.
+**Returning after M1.2?** Start with Lesson 02 for the runtime and tooling lessons. Lessons 07–09 cover the first project setup; run their commands from the repository root after the matching files are in place.
 
 ## Pick a session
 

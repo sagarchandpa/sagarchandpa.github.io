@@ -2,13 +2,14 @@
 
 [Learning home](README.md) · [Glossary](GLOSSARY.md) · [Project milestones](../docs/ROADMAP.md)
 
-**Available through M1.2:** Eight lessons in the [lesson library](README.md). Try one study session at a time:
+**Available through M1.3:** Nine lessons in the [lesson library](README.md). Try one study session at a time:
 
 1. **Trace execution.** Review the [first import](01-foundations/01-project-overview.md), then predict the [runtime probes](01-foundations/02-javascript-runtimes.md) before running them.
 2. **Trace a command.** Inspect a [Node process](02-development-tools/01-nodejs.md), distinguish [npm from npx](02-development-tools/02-npm-and-npx.md) and identify the [PowerShell launcher](02-development-tools/03-environment-and-path.md).
 3. **Make a compatibility decision.** Use the [version-range exercise](02-development-tools/04-semantic-versioning.md) to justify keeping or replacing a tool. Explain why a passing version check does not prove a build will work.
 4. **Read the manifest.** Open the [package manifest lesson](02-development-tools/05-package-json.md) alongside `package.json` and `.gitignore`. Explain why `node_modules/` is ignored and why a lockfile will matter later.
 5. **Run the dev server.** Follow the [Vite and ES modules lesson](02-development-tools/06-vite-and-es-modules.md). Install dependencies, start `npm run dev`, change `src/main.js`, then build and preview.
+6. **Check types.** Follow the [TypeScript basics lesson](02-development-tools/07-typescript-basics.md). Run `npm run typecheck`, break the null check on purpose, then fix it.
 
 The next rows below are future practice until their files exist.
 
