@@ -2,7 +2,7 @@
 
 Personal portfolio for presenting selected work, production web experience and the engineering decisions behind each project.
 
-**M2 · First component (minimal).** This repository contains the project plan, self-study lessons, and a minimal Vite + TypeScript + React app that renders the Sagar wordmark and introduction. It is still unstyled; the next milestone adds page structure and layout.
+**M3 · Page structure in progress.** This repository contains the project plan, self-study lessons, and a minimal Vite + TypeScript + React app with a dark base theme, intro, work, and contact sections with native navigation.
 
 ## Two ways to explore
 
@@ -15,4 +15,4 @@ The planned stack is React and TypeScript, built with Vite for static hosting on
 
 See the [development guide](docs/DEVELOPMENT.md) for the review workflow, the [learning roadmap](learning/ROADMAP.md) for study topics and the [glossary](learning/GLOSSARY.md) for terminology.
 
-**Next step:** Verify `npm run typecheck`, `npm run dev` and `npm run build`, then build the page structure and native navigation (M3) in small, reviewable steps.
+**Next step:** Verify the M3 layout on desktop/mobile and keyboard, then add verified work/background content (M4) in small, reviewable steps.
