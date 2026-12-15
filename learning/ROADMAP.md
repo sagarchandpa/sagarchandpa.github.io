@@ -2,7 +2,7 @@
 
 [Learning home](README.md) · [Glossary](GLOSSARY.md) · [Project milestones](../docs/ROADMAP.md)
 
-**Available through M2:** Eleven lessons in the [lesson library](README.md). Try one study session at a time:
+**Available through M4:** Twelve lessons in the [lesson library](README.md). Try one study session at a time:
 
 1. **Trace execution.** Review the [first import](01-foundations/01-project-overview.md), then predict the [runtime probes](01-foundations/02-javascript-runtimes.md) before running them.
 2. **Trace a command.** Inspect a [Node process](02-development-tools/01-nodejs.md), distinguish [npm from npx](02-development-tools/02-npm-and-npx.md) and identify the [PowerShell launcher](02-development-tools/03-environment-and-path.md).
@@ -12,6 +12,7 @@
 6. **Check types.** Follow the [TypeScript basics lesson](02-development-tools/07-typescript-basics.md). Run `npm run typecheck`, break the null check on purpose, then fix it.
 7. **Render a component.** Follow the [React setup lesson](02-development-tools/08-react-setup.md). Trace how `index.html` loads `main.tsx`, how `createRoot` mounts the app, and how `App` returns JSX.
 8. **Change a prop.** Follow the [first component lesson](03-react/01-first-component.md). Edit a prop in `App.tsx`, observe the UI change, then try a wrong prop type and read the TypeScript error.
+9. **Model content.** Follow the [typed content lesson](03-react/02-typed-content.md). Add a test project without a source URL and confirm the UI omits the link instead of rendering a fake one.
 
 The next rows below are future practice until their files exist.
 

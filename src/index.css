@@ -70,7 +70,8 @@ a:focus-visible {
 
 .nav-links {
   display: flex;
-  gap: 1.25rem;
+  flex-wrap: wrap;
+  gap: 1rem 1.25rem;
   list-style: none;
   margin: 0;
   padding: 0;
@@ -197,4 +198,99 @@ a:focus-visible {
 
 main[tabindex="-1"]:focus {
   outline: none;
+}
+
+.eyebrow {
+  margin: 0 0 0.75rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.project-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.project-highlights {
+  margin: 1rem 0 0;
+  padding-left: 1.25rem;
+  color: var(--muted);
+}
+
+.project-highlights li + li {
+  margin-top: 0.5rem;
+}
+
+.project-links {
+  margin: 1rem 0 0;
+}
+
+.stack {
+  display: grid;
+  gap: 1rem;
+}
+
+.entry-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.5rem;
+}
+
+.entry h3,
+.skill-group h3,
+.education h3 {
+  margin: 0;
+  font-size: 1.125rem;
+}
+
+.entry p {
+  margin: 0;
+}
+
+.entry-meta {
+  color: var(--muted);
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.skill-list {
+  margin: 0.75rem 0 0;
+  padding-left: 1.25rem;
+  color: var(--muted);
+}
+
+.skill-list li + li {
+  margin-top: 0.35rem;
+}
+
+.education {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+}
+
+.education p {
+  margin: 0.75rem 0 0;
+  color: var(--muted);
+}
+
+.education strong {
+  color: var(--text);
+}
+
+.contact-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.75rem;
 }

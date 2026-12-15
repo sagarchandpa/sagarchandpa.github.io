@@ -1,8 +1,58 @@
+type Project = {
+  name: string;
+  status: string;
+  sourceUrl?: string;
+  highlights: string[];
+};
+
+type ExperienceItem = {
+  role: string;
+  period: string;
+  summary: string;
+};
+
+type SkillGroup = {
+  label: string;
+  items: string[];
+};
+
 type IntroProps = {
   wordmark: string;
   title: string;
   summary: string;
 };
+
+const projects: Project[] = [
+  {
+    name: 'Resume Builder',
+    status: 'In progress',
+    sourceUrl: 'https://github.com/sagarchandpa/resume-builder',
+    highlights: [
+      'Built a browser-based resume builder with live preview and multiple templates using HTML, CSS, and JavaScript.',
+      'Added editing and customization features such as theme/paper views, section controls, design settings, and rich text formatting.',
+      'Implemented browser export workflows for PDF, DOCX, SVG, and PNG (per project source/changelog).',
+    ],
+  },
+];
+
+const experience: ExperienceItem[] = [
+  {
+    role: 'Senior Web Designer',
+    period: 'Aug 2022 – Present',
+    summary: '4+ years implementing production HTML, CSS, and JavaScript.',
+  },
+];
+
+const skillGroups: SkillGroup[] = [
+  {
+    label: 'Production web implementation',
+    items: ['HTML', 'CSS', 'JavaScript', 'Responsive UI implementation'],
+  },
+  {
+    label: 'Currently building with',
+    items: ['React', 'TypeScript', 'Vite (learning through this portfolio project)'],
+  },
+];
 
 function Intro({ wordmark, title, summary }: IntroProps) {
   return (
@@ -16,12 +66,19 @@ function Intro({ wordmark, title, summary }: IntroProps) {
             <a href="#work">Work</a>
           </li>
           <li>
+            <a href="#experience">Experience</a>
+          </li>
+          <li>
+            <a href="#skills">Skills</a>
+          </li>
+          <li>
             <a href="#contact">Contact</a>
           </li>
         </ul>
       </nav>
 
       <div id="about" className="intro">
+        <p className="eyebrow">Frontend Developer</p>
         <h1>{title}</h1>
         <p className="summary">{summary}</p>
       </div>
@@ -37,7 +94,7 @@ function App() {
       </a>
       <Intro
         wordmark="Sagar"
-        title="Sagar Chandpa — Frontend Developer"
+        title="Sagar Chandpa"
         summary="I build practical web interfaces with clear structure, reliable behavior, and maintainable code."
       />
 
@@ -45,22 +102,83 @@ function App() {
         <section id="work" className="section" aria-labelledby="work-heading">
           <p className="section-label">Selected work</p>
           <h2 id="work-heading">Work</h2>
-          <article className="project-card">
-            <div className="project-card-header">
-              <h3>Resume Builder</h3>
-              <p className="project-status">In progress</p>
-            </div>
-          </article>
+          <div className="project-list">
+            {projects.map((project) => (
+              <article className="project-card" key={project.name}>
+                <div className="project-card-header">
+                  <h3>{project.name}</h3>
+                  <p className="project-status">{project.status}</p>
+                </div>
+                <ul className="project-highlights">
+                  {project.highlights.map((highlight) => (
+                    <li key={highlight}>{highlight}</li>
+                  ))}
+                </ul>
+                {project.sourceUrl ? (
+                  <p className="project-links">
+                    <a href={project.sourceUrl} target="_blank" rel="noreferrer noopener">
+                      Source (GitHub)
+                    </a>
+                  </p>
+                ) : null}
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section id="experience" className="section" aria-labelledby="experience-heading">
+          <p className="section-label">Background</p>
+          <h2 id="experience-heading">Experience</h2>
+          <div className="stack">
+            {experience.map((item) => (
+              <article className="entry" key={item.role}>
+                <div className="entry-header">
+                  <h3>{item.role}</h3>
+                  <p className="entry-meta">{item.period}</p>
+                </div>
+                <p>{item.summary}</p>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section id="skills" className="section" aria-labelledby="skills-heading">
+          <p className="section-label">Capabilities</p>
+          <h2 id="skills-heading">Skills</h2>
+          <div className="skills-grid">
+            {skillGroups.map((group) => (
+              <div className="skill-group" key={group.label}>
+                <h3>{group.label}</h3>
+                <ul className="skill-list">
+                  {group.items.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+
+          <div className="education">
+            <h3>Education</h3>
+            <p>
+              <strong>B.Tech in Computer Engineering</strong> (2023)
+            </p>
+          </div>
         </section>
 
         <section id="contact" className="section" aria-labelledby="contact-heading">
           <p className="section-label">Get in touch</p>
           <h2 id="contact-heading">Contact</h2>
-          <p>
-            <a href="https://github.com/sagarchandpa" target="_blank" rel="noreferrer noopener">
-              GitHub profile
-            </a>
-          </p>
+          <ul className="contact-list">
+            <li>
+              <a href="mailto:sagarchandpa3559@gmail.com">sagarchandpa3559@gmail.com</a>
+            </li>
+            <li>
+              <a href="https://github.com/sagarchandpa" target="_blank" rel="noreferrer noopener">
+                GitHub profile
+              </a>
+            </li>
+          </ul>
         </section>
       </main>
 
