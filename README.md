@@ -2,7 +2,7 @@
 
 Personal portfolio for presenting selected work, production web experience and the engineering decisions behind each project.
 
-**M1.1 · Project initialized (no runnable app yet).** This repository contains the project plan, self-study lessons and the initial npm project manifest. Dependencies are not installed yet, and there is no application to run or deploy.
+**M1.2 · Vite setup (minimal).** This repository contains the project plan, self-study lessons, the npm project manifest and a minimal Vite + ES module entry. After `npm install`, you can run the local dev server and build, but there is no React/TypeScript portfolio UI yet.
 
 ## Two ways to explore
 
@@ -15,4 +15,4 @@ The planned stack is React and TypeScript, built with Vite for static hosting on
 
 See the [development guide](docs/DEVELOPMENT.md) for the review workflow, the [learning roadmap](learning/ROADMAP.md) for study topics and the [glossary](learning/GLOSSARY.md) for terminology.
 
-**Next step:** Add Vite as the first development dependency (M1.2), then introduce TypeScript and React in small, reviewable steps.
+**Next step:** Install dependencies locally (`npm install`), verify the Vite dev/build flow, then introduce TypeScript (M1.3) in a small, reviewable step.
