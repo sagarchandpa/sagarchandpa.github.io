@@ -2,7 +2,7 @@
 
 Personal portfolio for presenting selected work, production web experience and the engineering decisions behind each project.
 
-**M1.4 · React setup (minimal).** This repository contains the project plan, self-study lessons, the npm project manifest and a minimal Vite + TypeScript + React entry. After `npm install`, you can run type checking, the local dev server and a production build, but the rendered component is still a temporary placeholder.
+**M2 · First component (minimal).** This repository contains the project plan, self-study lessons, and a minimal Vite + TypeScript + React app that renders the Sagar wordmark and introduction. It is still unstyled; the next milestone adds page structure and layout.
 
 ## Two ways to explore
 
@@ -15,4 +15,4 @@ The planned stack is React and TypeScript, built with Vite for static hosting on
 
 See the [development guide](docs/DEVELOPMENT.md) for the review workflow, the [learning roadmap](learning/ROADMAP.md) for study topics and the [glossary](learning/GLOSSARY.md) for terminology.
 
-**Next step:** Install dependencies locally (`npm install`), verify `npm run typecheck`, `npm run dev` and `npm run build`, then render the first real component (M1.5) in a small, reviewable step.
+**Next step:** Verify `npm run typecheck`, `npm run dev` and `npm run build`, then build the page structure and native navigation (M3) in small, reviewable steps.

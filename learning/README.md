@@ -18,8 +18,9 @@
 | [08 · Vite and ES modules](02-development-tools/06-vite-and-es-modules.md) | What does Vite do, and how does a browser load a module? | 20–30 min |
 | [09 · TypeScript basics](02-development-tools/07-typescript-basics.md) | What does TypeScript catch that JavaScript does not? | 20–30 min |
 | [10 · React setup](02-development-tools/08-react-setup.md) | How does a React component end up on the screen? | 20–30 min |
+| [11 · Your first component](03-react/01-first-component.md) | How do typed props change what a component renders? | 20–30 min |
 
-**Returning after M1.3?** Start with Lesson 02 for the runtime and tooling lessons. Lessons 07–10 cover the first project setup; run their commands from the repository root after the matching files are in place.
+**Returning after M1.4?** Lessons 07–10 cover project setup. Lesson 11 is the first real React component lesson; run `npm run dev` from the repository root to try it.
 
 ## Pick a session
 
