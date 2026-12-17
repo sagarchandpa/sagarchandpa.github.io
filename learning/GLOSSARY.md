@@ -28,6 +28,10 @@
 | Render | React calculates the desired UI. This need not result in a change to the DOM. |
 | JSX / TSX | Syntax for describing elements inside JavaScript; `.tsx` is a TypeScript file that supports JSX. |
 | Type check | Static analysis of whether code follows type rules. Not a runtime test. |
+| Side-effect import | An import such as `import './index.css'` that loads a module for its effects without importing a value. |
+| Declaration file (`.d.ts`) | A TypeScript file that describes types for code or assets without providing runtime implementation. |
+| Ambient module declaration | A type declaration that tells TypeScript a module matching a name or pattern exists, such as Vite's declarations for CSS imports. |
+| Vite client types | Vite-provided declarations for browser-side assets and APIs, included with `/// <reference types="vite/client" />`. |
 | Fragment | The part of a URL after `#`, often identifying an element in the current document. |
 
 ## Delivering the site

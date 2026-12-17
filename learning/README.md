@@ -21,8 +21,9 @@
 | [11 · Your first component](03-react/01-first-component.md) | How do typed props change what a component renders? | 20–30 min |
 | [12 · Typed content and honest UI](03-react/02-typed-content.md) | How do you render real content without faking missing data? | 20–30 min |
 | [13 · Copy email with useful feedback](03-react/03-copy-email.md) | How should an interface handle clipboard success and failure? | 20–30 min |
+| [14 · Asset imports and TypeScript declarations](02-development-tools/09-asset-import-types.md) | Why can Vite build CSS while `tsc` reports an import error? | 20–30 min |
 
-**Returning after M5?** Lessons 07–13 cover setup, React content, and browser interactions. Lesson 13 follows the portfolio's email-copy action and its failure feedback.
+**Returning after M6's typecheck finding?** Lessons 07–14 cover setup, React content, browser interactions, and asset types. Lesson 14 explains the CSS side-effect import error and the Vite client declaration that fixed it.
 
 ## Pick a session
 
