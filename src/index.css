@@ -337,28 +337,34 @@ main[tabindex="-1"]:focus {
 }
 
 .social-link {
-  display: grid;
-  width: 2.75rem;
-  height: 2.75rem;
-  place-items: center;
-  border: 1px solid var(--border);
-  border-radius: 50%;
-  background: var(--bg-elevated);
-  color: var(--text);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.25rem;
+  color: var(--muted);
   text-decoration: none;
-  transition: border-color 150ms ease, background-color 150ms ease;
+  transition: color 150ms ease;
 }
 
 .social-link svg {
   display: block;
-  width: 1.2rem;
-  height: 1.2rem;
+  width: 1.5rem;
+  height: 1.5rem;
   fill: currentColor;
 }
 
+.social-link .instagram-icon {
+  fill: none;
+  stroke: currentColor;
+}
+
+.social-link .instagram-dot {
+  fill: currentColor;
+  stroke: none;
+}
+
 .social-link:hover {
-  border-color: var(--muted);
-  background: #222222;
+  color: var(--text);
 }
 
 .social-link:focus-visible {
