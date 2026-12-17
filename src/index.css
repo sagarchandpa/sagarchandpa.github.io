@@ -294,3 +294,35 @@ main[tabindex="-1"]:focus {
   display: grid;
   gap: 0.75rem;
 }
+
+.contact-email {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+}
+
+.copy-email-button {
+  padding: 0.4rem 0.7rem;
+  border: 1px solid var(--border);
+  border-radius: 0.25rem;
+  background: var(--bg-elevated);
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+}
+
+.copy-email-button:hover {
+  border-color: var(--muted);
+}
+
+.copy-email-button:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 3px;
+}
+
+.copy-status {
+  min-height: 1.6em;
+  margin: 0.75rem 0 0;
+  color: var(--muted);
+}

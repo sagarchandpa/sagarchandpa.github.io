@@ -1,3 +1,28 @@
+import { useState } from 'react';
+
+const contactEmail = 'sagarchandpa3559@gmail.com';
+
+function copyWithLegacyCommand(text: string): boolean {
+  const textarea = document.createElement('textarea');
+  textarea.value = text;
+  const previousFocus = document.activeElement;
+  textarea.setAttribute('readonly', '');
+  textarea.style.position = 'fixed';
+  textarea.style.left = '-9999px';
+  textarea.style.opacity = '0';
+  document.body.appendChild(textarea);
+  textarea.select();
+
+  try {
+    return document.execCommand('copy');
+  } finally {
+    document.body.removeChild(textarea);
+    if (previousFocus instanceof HTMLElement) {
+      previousFocus.focus();
+    }
+  }
+}
+
 type Project = {
   name: string;
   status: string;
@@ -87,6 +112,32 @@ function Intro({ wordmark, title, summary }: IntroProps) {
 }
 
 function App() {
+  const [copyStatus, setCopyStatus] = useState('');
+
+  async function handleCopyEmail() {
+    setCopyStatus('Copying email address…');
+
+    try {
+      if (window.isSecureContext && navigator.clipboard?.writeText) {
+        await navigator.clipboard.writeText(contactEmail);
+        setCopyStatus('Email address copied to clipboard.');
+        return;
+      }
+    } catch {
+      // Clipboard permissions or browser support may prevent the modern API from working.
+    }
+
+    try {
+      if (copyWithLegacyCommand(contactEmail)) {
+        setCopyStatus('Email address copied to clipboard.');
+      } else {
+        setCopyStatus('Could not copy automatically. Select and copy the email address, or use its email link.');
+      }
+    } catch {
+      setCopyStatus('Could not copy automatically. Select and copy the email address, or use its email link.');
+    }
+  }
+
   return (
     <div className="page">
       <a className="skip-link" href="#main-content">
@@ -170,8 +221,11 @@ function App() {
           <p className="section-label">Get in touch</p>
           <h2 id="contact-heading">Contact</h2>
           <ul className="contact-list">
-            <li>
-              <a href="mailto:sagarchandpa3559@gmail.com">sagarchandpa3559@gmail.com</a>
+            <li className="contact-email">
+              <a href={`mailto:${contactEmail}`}>{contactEmail}</a>
+              <button className="copy-email-button" type="button" onClick={handleCopyEmail}>
+                Copy email
+              </button>
             </li>
             <li>
               <a href="https://github.com/sagarchandpa" target="_blank" rel="noreferrer noopener">
@@ -179,6 +233,9 @@ function App() {
               </a>
             </li>
           </ul>
+          <p className="copy-status" role="status" aria-live="polite">
+            {copyStatus}
+          </p>
         </section>
       </main>
 

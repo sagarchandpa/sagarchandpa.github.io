@@ -2,7 +2,7 @@
 
 Personal portfolio for presenting selected work, production web experience and the engineering decisions behind each project.
 
-**M4 · Content in progress.** This repository contains the project plan, self-study lessons, and a minimal Vite + TypeScript + React app with a dark base theme, native navigation, and verified work/experience/skills content.
+**M5 · Contact improvements in progress.** This repository contains the project plan, self-study lessons, and a minimal Vite + TypeScript + React app with a dark base theme, native navigation, verified work/experience/skills content, and accessible contact actions.
 
 ## Two ways to explore
 
@@ -15,4 +15,4 @@ The planned stack is React and TypeScript, built with Vite for static hosting on
 
 See the [development guide](docs/DEVELOPMENT.md) for the review workflow, the [learning roadmap](learning/ROADMAP.md) for study topics and the [glossary](learning/GLOSSARY.md) for terminology.
 
-**Next step:** Review the M4 content for accuracy, then add a contact copy action with fallback (M5) and run the release review (M6).
+**Next step:** Review the M5 copy-email behavior, then run the release review (M6).

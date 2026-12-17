@@ -20,8 +20,9 @@
 | [10 · React setup](02-development-tools/08-react-setup.md) | How does a React component end up on the screen? | 20–30 min |
 | [11 · Your first component](03-react/01-first-component.md) | How do typed props change what a component renders? | 20–30 min |
 | [12 · Typed content and honest UI](03-react/02-typed-content.md) | How do you render real content without faking missing data? | 20–30 min |
+| [13 · Copy email with useful feedback](03-react/03-copy-email.md) | How should an interface handle clipboard success and failure? | 20–30 min |
 
-**Returning after M2?** Lessons 07–11 cover setup and first component. Lesson 12 shows how project/experience/skills content is modeled as typed data.
+**Returning after M5?** Lessons 07–13 cover setup, React content, and browser interactions. Lesson 13 follows the portfolio's email-copy action and its failure feedback.
 
 ## Pick a session
 
