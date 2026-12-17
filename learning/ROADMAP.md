@@ -27,7 +27,7 @@
 | Project list | JavaScript array methods, TypeScript object types, optional fields, keys and conditional rendering | Model a project without a demo. Explain why a missing link is better than a disabled fake link. |
 | Copy email | Browser APIs, promises, event handlers, React state and accessible feedback | Predict the interface after permission denial. Distinguish content from temporary state. |
 | Quality review | Type checks, behavior tests, accessibility and performance | Identify a broken behavior that passes a type check and design a test for it. |
-| Publishing | Static assets, HTTP requests, build automation and caching | Trace a published URL to its file and diagnose a missing asset. |
+| Publishing | Static assets, GitHub Actions jobs/artifacts, deploy permissions and caching | Trace a push to `main` through checks, `dist/`, the Pages artifact and deployment; explain why this user-site repo uses the root base path. |
 
 ## Look up one topic at a time
 
@@ -35,5 +35,6 @@
 - Types: [TypeScript for JavaScript programmers](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html).
 - Interfaces: [React: Your First Component](https://react.dev/learn/your-first-component), then [Thinking in React](https://react.dev/learn/thinking-in-react).
 - Interactions: [MDN: Clipboard.writeText](https://developer.mozilla.org/en-US/docs/Web/API/Clipboard/writeText) and [React: State as a Snapshot](https://react.dev/learn/state-as-a-snapshot).
+- Publishing: [GitHub Pages custom workflows](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages) and [Vite: Static Deploy](https://vite.dev/guide/static-deploy.html#github-pages).
 
 Later topics such as data fetching, effects, generics and routing belong where an actual requirement makes their trade-offs visible. Do not add them just to complete a checklist.

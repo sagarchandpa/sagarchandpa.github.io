@@ -49,3 +49,28 @@ A clean working tree means there are no pending changes reported by Git. It does
 ## Later application checks
 
 Document actual commands only after scripts exist. For UI changes verify keyboard use, visible focus, small-screen behavior and failure states, alongside relevant automated checks. Record a decision when changing an architectural constraint, not for every small edit.
+
+## Deploying to GitHub Pages
+
+This repository is the account's user site (`sagarchandpa.github.io`), so the site is served from the domain root. Vite's default `/` base path is appropriate; no project-subpath override is required.
+
+### One-time repository setting
+
+In the GitHub repository, open **Settings → Pages → Build and deployment** and set **Source** to **GitHub Actions**. The workflow cannot publish until Pages is enabled for Actions.
+
+### Automatic and manual deployments
+
+`.github/workflows/deploy.yml` runs on pushes to `main` and can also be started manually from the **Actions** tab. It:
+
+1. Checks out the repository and sets up Node.js 24.
+2. Installs exactly the lockfile versions with `npm ci`.
+3. Runs `npm run typecheck` and `npm run build`.
+4. Uploads `dist/` as the Pages artifact and deploys it with the GitHub Pages Actions.
+
+The deployment uses the `github-pages` environment and the minimum Pages/OIDC token permissions needed by the deploy action. No personal access token or secret is required.
+
+### Verify a deployment
+
+After pushing to `main`, open the repository's **Actions** tab and wait for both `build` and `deploy` jobs to pass. The deployment job reports the published URL; for this user-site repository it should be `https://sagarchandpa.github.io/`.
+
+Check the live root page and favicon, refresh the page, navigate to each section, and test the email and social links. A successful build artifact is not proof that Pages settings are enabled or that the public URL has finished updating. If a deployment fails, read the failing step's log before rerunning; do not change the Vite base path unless the repository URL structure changes.
