@@ -250,7 +250,7 @@ function App() {
                 rel="noreferrer noopener"
                 aria-label="LinkedIn profile (opens in a new tab)"
               >
-                <svg viewBox="0 0 24 24" aria-hidden="true">
+                <svg className="linkedin-icon" viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14ZM8.34 10H5.67v8h2.67v-8Zm-.03-2.46a1.55 1.55 0 1 0-3.1 0 1.55 1.55 0 0 0 3.1 0ZM18.34 13.42c0-2.42-1.29-3.55-3.01-3.55a2.6 2.6 0 0 0-2.34 1.28V10h-2.67v8h2.67v-4.17c0-1.1.21-2.17 1.58-2.17 1.35 0 1.37 1.26 1.37 2.24V18h2.4v-4.58Z" />
                 </svg>
               </a>
