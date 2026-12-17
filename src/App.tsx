@@ -232,6 +232,21 @@ function App() {
                 GitHub profile
               </a>
             </li>
+            <li>
+              <a href="https://linkedin.com/in/sagarchandpa" target="_blank" rel="noreferrer noopener">
+                LinkedIn
+              </a>
+            </li>
+            <li>
+              <a href="https://x.com/sagarkchandpa" target="_blank" rel="noreferrer noopener">
+                X
+              </a>
+            </li>
+            <li>
+              <a href="https://instagram.com/sagarchandpa" target="_blank" rel="noreferrer noopener">
+                Instagram
+              </a>
+            </li>
           </ul>
           <p className="copy-status" role="status" aria-live="polite">
             {copyStatus}
