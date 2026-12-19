@@ -14,7 +14,7 @@ The app state is initialized with a literal default:
 const [theme, setTheme] = useState<Theme>('dark');
 ```
 
-A button requests the other mode. Its visible label describes the action it will take: “Switch to light mode” or “Switch to dark mode.” It remains a real button, so it works with keyboard activation and assistive technology.
+A button requests the other mode. Its accessible label describes the action it will take: “Switch to light mode” or “Switch to dark mode.” The sun or moon icon indicates the target mode. It remains a real button, so it works with keyboard activation and assistive technology.
 
 ## State updates the document theme
 
