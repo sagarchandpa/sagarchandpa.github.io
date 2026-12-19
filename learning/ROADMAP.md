@@ -2,7 +2,7 @@
 
 [Learning home](README.md) · [Glossary](GLOSSARY.md) · [Project milestones](../docs/ROADMAP.md)
 
-**Available: 14 lessons** in the [lesson library](README.md). Try one study session at a time:
+**Available: 15 lessons** in the [lesson library](README.md). Try one study session at a time:
 
 1. **Trace execution.** Review the [first import](01-foundations/01-project-overview.md), then predict the [runtime probes](01-foundations/02-javascript-runtimes.md) before running them.
 2. **Trace a command.** Inspect a [Node process](02-development-tools/01-nodejs.md), distinguish [npm from npx](02-development-tools/02-npm-and-npx.md) and identify the [PowerShell launcher](02-development-tools/03-environment-and-path.md).
@@ -15,6 +15,7 @@
 9. **Model content.** Follow the [typed content lesson](03-react/02-typed-content.md). Add a test project without a source URL and confirm the UI omits the link instead of rendering a fake one.
 10. **Copy email.** Follow the [copy email lesson](03-react/03-copy-email.md). Test successful copying, keyboard use, and failure feedback while keeping the mailto link available.
 11. **Explain asset types.** Follow the [asset-import lesson](02-development-tools/09-asset-import-types.md). Compare `npm run typecheck` with `npm run build`, then explain how `src/vite-env.d.ts` makes Vite's asset types visible to TypeScript.
+12. **Switch themes.** Follow the [theme-switcher lesson](03-react/05-theme-switcher.md). Trace the initial dark state to the root `data-theme` attribute and test focus, links, cards, and controls in both palettes.
 
 | When | Learn | Practice and explain |
 | --- | --- | --- |
@@ -24,6 +25,7 @@
 | Asset imports | Side-effect imports, ambient declarations and Vite client types | Explain the CSS TS2882 error. Why did `vite build` pass when `tsc --noEmit` failed? |
 | First component | React, JSX, TSX, functions and props | Predict what changes when the same component gets a different title. |
 | Navigation | Semantic landmarks, fragment links, CSS color roles and focus | Use only a keyboard to reach a section. Explain why a link is preferable to a click handler here. |
+| Theme switching | React state, effects, data attributes, CSS custom properties and contrast | Test both palettes with keyboard focus; refresh and confirm the chosen dark-by-default behavior. |
 | Project list | JavaScript array methods, TypeScript object types, optional fields, keys and conditional rendering | Model a project without a demo. Explain why a missing link is better than a disabled fake link. |
 | Copy email | Browser APIs, promises, event handlers, React state and accessible feedback | Predict the interface after permission denial. Distinguish content from temporary state. |
 | Quality review | Type checks, behavior tests, accessibility and performance | Identify a broken behavior that passes a type check and design a test for it. |

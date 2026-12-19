@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 
 const contactEmail = 'sagarchandpa3559@gmail.com';
 
@@ -41,10 +41,14 @@ type SkillGroup = {
   items: string[];
 };
 
+type Theme = 'dark' | 'light';
+
 type IntroProps = {
   wordmark: string;
   title: string;
   summary: string;
+  theme: Theme;
+  onToggleTheme: () => void;
 };
 
 const projects: Project[] = [
@@ -79,27 +83,32 @@ const skillGroups: SkillGroup[] = [
   },
 ];
 
-function Intro({ wordmark, title, summary }: IntroProps) {
+function Intro({ wordmark, title, summary, theme, onToggleTheme }: IntroProps) {
   return (
     <header className="site-header">
       <nav className="site-nav" aria-label="Primary">
         <a className="wordmark" href="#about">
           {wordmark}
         </a>
-        <ul className="nav-links">
-          <li>
-            <a href="#work">Work</a>
-          </li>
-          <li>
-            <a href="#experience">Experience</a>
-          </li>
-          <li>
-            <a href="#skills">Skills</a>
-          </li>
-          <li>
-            <a href="#contact">Contact</a>
-          </li>
-        </ul>
+        <div className="nav-tools">
+          <ul className="nav-links">
+            <li>
+              <a href="#work">Work</a>
+            </li>
+            <li>
+              <a href="#experience">Experience</a>
+            </li>
+            <li>
+              <a href="#skills">Skills</a>
+            </li>
+            <li>
+              <a href="#contact">Contact</a>
+            </li>
+          </ul>
+          <button className="theme-toggle" type="button" onClick={onToggleTheme}>
+            Switch to {theme === 'dark' ? 'light' : 'dark'} mode
+          </button>
+        </div>
       </nav>
 
       <div id="about" className="intro">
@@ -112,7 +121,16 @@ function Intro({ wordmark, title, summary }: IntroProps) {
 }
 
 function App() {
+  const [theme, setTheme] = useState<Theme>('dark');
   const [copyStatus, setCopyStatus] = useState('');
+
+  useEffect(() => {
+    document.documentElement.dataset.theme = theme;
+  }, [theme]);
+
+  function handleToggleTheme() {
+    setTheme((currentTheme) => (currentTheme === 'dark' ? 'light' : 'dark'));
+  }
 
   async function handleCopyEmail() {
     setCopyStatus('Copying email address…');
@@ -147,6 +165,8 @@ function App() {
         wordmark="Sagar"
         title="Sagar Chandpa"
         summary="I build practical web interfaces with clear structure, reliable behavior, and maintainable code."
+        theme={theme}
+        onToggleTheme={handleToggleTheme}
       />
 
       <main id="main-content" tabIndex={-1}>

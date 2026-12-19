@@ -22,8 +22,9 @@
 | [12 · Typed content and honest UI](03-react/02-typed-content.md) | How do you render real content without faking missing data? | 20–30 min |
 | [13 · Copy email with useful feedback](03-react/03-copy-email.md) | How should an interface handle clipboard success and failure? | 20–30 min |
 | [14 · Asset imports and TypeScript declarations](02-development-tools/09-asset-import-types.md) | Why can Vite build CSS while `tsc` reports an import error? | 20–30 min |
+| [15 · A dark/light theme switcher](03-react/05-theme-switcher.md) | How can one state value switch the page palette accessibly? | 20–30 min |
 
-**Returning after M6's typecheck finding?** Lessons 07–14 cover setup, React content, browser interactions, and asset types. Lesson 14 explains the CSS side-effect import error and the Vite client declaration that fixed it.
+**Returning after the theme-switcher feature?** Lessons 07–15 cover setup, React content, browser interactions, asset types, and CSS themes. Lesson 15 traces React state to the page’s `data-theme` and color variables.
 
 ## Pick a session
 
