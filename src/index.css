@@ -456,20 +456,16 @@ main[tabindex="-1"]:focus {
   fill: currentColor;
 }
 
+.social-link .github-icon,
 .social-link .linkedin-icon,
 .social-link .instagram-icon {
   width: 1.65rem;
   height: 1.65rem;
 }
 
-.social-link .instagram-icon {
+.social-link .x-icon {
   fill: none;
   stroke: currentColor;
-}
-
-.social-link .instagram-dot {
-  fill: currentColor;
-  stroke: none;
 }
 
 .social-link:hover {
