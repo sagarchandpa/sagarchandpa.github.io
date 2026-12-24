@@ -278,6 +278,12 @@ main[tabindex="-1"]:focus {
   margin-top: 0.5rem;
 }
 
+.project-highlights li::marker,
+.skill-list li::marker {
+  color: var(--accent);
+  font-size: 1.1em;
+}
+
 .project-links {
   margin: 1rem 0 0;
 }
