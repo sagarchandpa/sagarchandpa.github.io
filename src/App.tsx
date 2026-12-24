@@ -93,9 +93,6 @@ function Intro({ wordmark, title, summary, theme, onToggleTheme }: IntroProps) {
         <div className="nav-tools">
           <ul className="nav-links">
             <li>
-              <a href="#about-me">About</a>
-            </li>
-            <li>
               <a href="#work">Work</a>
             </li>
             <li>
@@ -103,6 +100,9 @@ function Intro({ wordmark, title, summary, theme, onToggleTheme }: IntroProps) {
             </li>
             <li>
               <a href="#skills">Skills</a>
+            </li>
+            <li>
+              <a href="#about-me">About</a>
             </li>
             <li>
               <a href="#contact">Contact</a>
