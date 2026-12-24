@@ -10,6 +10,8 @@
   --skip-background: #ffffff;
   --skip-text: #111111;
   --link-hover: #ffffff;
+  --status-in-progress: #f0b84b;
+  --status-halo: rgba(240, 184, 75, 0.18);
   --max-width: 960px;
 }
 
@@ -25,6 +27,8 @@
   --skip-background: #111111;
   --skip-text: #ffffff;
   --link-hover: #000000;
+  --status-in-progress: #8a5b00;
+  --status-halo: rgba(138, 91, 0, 0.14);
 }
 
 *,
@@ -202,9 +206,21 @@ a:focus-visible {
 }
 
 .project-status {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
   margin: 0;
   color: var(--muted);
   font-size: 0.9375rem;
+}
+
+.status-indicator {
+  width: 0.55rem;
+  height: 0.55rem;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background-color: var(--status-in-progress);
+  box-shadow: 0 0 0 3px var(--status-halo);
 }
 
 .site-footer {

@@ -212,7 +212,10 @@ function App() {
               <article className="project-card" key={project.name}>
                 <div className="project-card-header">
                   <h3>{project.name}</h3>
-                  <p className="project-status">{project.status}</p>
+                  <p className="project-status">
+                    <span className="status-indicator" aria-hidden="true" />
+                    {project.status}
+                  </p>
                 </div>
                 <ul className="project-highlights">
                   {project.highlights.map((highlight) => (
