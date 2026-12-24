@@ -204,40 +204,6 @@ function App() {
       />
 
       <main id="main-content" tabIndex={-1}>
-        <section id="about-me" className="section" aria-labelledby="about-heading">
-          <p className="section-label">About</p>
-          <h2 id="about-heading">About Me</h2>
-          <div className="stack">
-            <p className="summary">
-              I'm a Software Developer with a background in Computer Engineering and a passion for
-              building practical, well-engineered solutions.
-            </p>
-            <p className="summary">
-              My journey started with web development, where I developed a strong foundation in
-              frontend technologies and creating user-focused digital experiences. Over time, my
-              curiosity has taken me beyond the interface — exploring software architecture,
-              automation, backend development, and how different systems work together.
-            </p>
-            <p className="summary">
-              I enjoy turning ideas into functional projects, understanding problems at their core,
-              and building tools that make everyday workflows simpler and more efficient. From
-              developing web applications to designing automation systems, I believe good software
-              is not just about writing code — it's about solving problems thoughtfully.
-            </p>
-            <p className="summary">
-              I'm continuously learning, experimenting with new technologies, and expanding my
-              engineering perspective. Currently, I'm exploring React, TypeScript, Python, and deeper
-              software engineering concepts.
-            </p>
-            <p className="summary">
-              <strong>
-                My goal is simple: keep building, keep learning, and create software that makes a
-                difference.
-              </strong>
-            </p>
-          </div>
-        </section>
-
         <section id="work" className="section" aria-labelledby="work-heading">
           <p className="section-label">Selected work</p>
           <h2 id="work-heading">Work</h2>
@@ -301,6 +267,40 @@ function App() {
             <h3>Education</h3>
             <p>
               <strong>B.Tech in Computer Engineering</strong> (2023)
+            </p>
+          </div>
+        </section>
+
+        <section id="about-me" className="section" aria-labelledby="about-heading">
+          <p className="section-label">About</p>
+          <h2 id="about-heading">About Me</h2>
+          <div className="stack">
+            <p className="summary">
+              I'm a Software Developer with a background in Computer Engineering and a passion for
+              building practical, well-engineered solutions.
+            </p>
+            <p className="summary">
+              My journey started with web development, where I developed a strong foundation in
+              frontend technologies and creating user-focused digital experiences. Over time, my
+              curiosity has taken me beyond the interface — exploring software architecture,
+              automation, backend development, and how different systems work together.
+            </p>
+            <p className="summary">
+              I enjoy turning ideas into functional projects, understanding problems at their core,
+              and building tools that make everyday workflows simpler and more efficient. From
+              developing web applications to designing automation systems, I believe good software
+              is not just about writing code — it's about solving problems thoughtfully.
+            </p>
+            <p className="summary">
+              I'm continuously learning, experimenting with new technologies, and expanding my
+              engineering perspective. Currently, I'm exploring React, TypeScript, Python, and deeper
+              software engineering concepts.
+            </p>
+            <p className="summary">
+              <strong>
+                My goal is simple: keep building, keep learning, and create software that makes a
+                difference.
+              </strong>
             </p>
           </div>
         </section>
