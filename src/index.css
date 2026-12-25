@@ -318,7 +318,15 @@ main[tabindex="-1"]:focus {
 }
 
 .project-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
   margin: 1rem 0 0;
+}
+
+.project-demo-link {
+  font-weight: 600;
 }
 
 .project-source-link {
