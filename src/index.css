@@ -320,13 +320,24 @@ main[tabindex="-1"]:focus {
 .project-links {
   display: flex;
   align-items: center;
+  justify-content: space-between;
   flex-wrap: wrap;
   gap: 1rem;
   margin: 1rem 0 0;
 }
 
 .project-demo-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
   font-weight: 600;
+}
+
+.project-demo-icon {
+  display: block;
+  width: 1rem;
+  height: 1rem;
+  flex: 0 0 auto;
 }
 
 .project-source-link {
